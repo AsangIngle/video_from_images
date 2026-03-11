@@ -1,0 +1,6 @@
+train: /content/tooth/train
+val: /content/tooth/valid
+test: /content/tooth/test 
+
+nc: 2  # number of classes
+names: ['dental cavity', 'periapical lesion']
